@@ -1,0 +1,10 @@
+# robots.txt for VOID ENGINE
+
+User-agent: *
+Allow: /
+
+# Disallow API endpoints
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://void-engine.vercel.app/sitemap.xml
